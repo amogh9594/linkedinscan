@@ -1,6 +1,4 @@
-<<<<<<< HEAD
-# linkedinscan
-linkedinscan
+#linkedinscan
 =======
 # Profile Worth
 
