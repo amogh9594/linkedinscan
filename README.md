@@ -1,5 +1,3 @@
-#linkedinscan
-=======
 # Profile Worth
 
 A Streamlit app that reads a resume, suggests profile details, and estimates an
@@ -61,4 +59,3 @@ python3 -m unittest discover -s tests -v
 
 This tool is for exploration and career planning, not financial or employment
 advice.
->>>>>>> 16c6558 (Initial commit)
